@@ -1,0 +1,86 @@
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background-color: #f4f9f4; 
+    color: #333; 
+    padding: 20px; 
+}
+
+.container { 
+    max-width: 600px; 
+    margin: auto; 
+    background: white; 
+    padding: 30px; 
+    border-radius: 15px; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+    border-top: 8px solid #2d6a4f; 
+}
+
+h2 { 
+    color: #2d6a4f; 
+    text-align: center; 
+}
+
+.subtitulo {
+    text-align: center; 
+    font-size: 0.9em;
+    margin-bottom: 20px;
+}
+
+.campo { 
+    margin-bottom: 15px; 
+}
+
+label { 
+    display: block; 
+    margin-bottom: 5px; 
+    font-weight: bold; 
+}
+
+input, select { 
+    width: 100%; 
+    padding: 10px; 
+    border: 1px solid #ccc; 
+    border-radius: 5px; 
+    box-sizing: border-box; 
+}
+
+button { 
+    width: 100%; 
+    padding: 12px; 
+    background-color: #40916c; 
+    color: white; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-size: 16px; 
+    transition: 0.3s; 
+    font-weight: bold;
+}
+
+button:hover { 
+    background-color: #1b4332; 
+}
+
+#resultado { 
+    margin-top: 20px; 
+    padding: 15px; 
+    border-radius: 5px; 
+    display: none; 
+}
+
+.alerta { 
+    background-color: #ffe5e5; 
+    border-left: 5px solid #d90429; 
+}
+
+.seguro { 
+    background-color: #d8f3dc; 
+    border-left: 5px solid #2d6a4f; 
+}
+
+.dicas { 
+    font-size: 0.9em; 
+    color: #555; 
+    margin-top: 10px; 
+    line-height: 1.6;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador AgroSustentável - Agrinho 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Simulador de Equilíbrio Agrinho 2026</h2>
+    <p class="subtitulo">Detecte o Nível de Dano Econômico (NDE)</p>
+    
+    <div class="campo">
+        <label for="cultura">Cultura Principal:</label>
+        <select id="cultura">
+            <option value="soja">Soja (Praga: Lagarta-da-soja)</option>
+            <option value="milho">Milho (Praga: Lagarta-do-cartucho)</option>
+        </select>
+    </div>
+
+    <div class="campo">
+        <label for="area">Área da Plantação (Hectares):</label>
+        <input type="number" id="area" placeholder="Ex: 10" min="1">
+    </div>
+
+    <div class="campo">
+        <label for="insetos">Média de Insetos (por batida/planta):</label>
+        <input type="number" id="insetos" placeholder="Ex: 15" min="0">
+    </div>
+
+    <button onclick="calcular()">Analisar Sustentabilidade</button>
+
+    <div id="resultado">
+        <h3 id="tituloResultado"></h3>
+        <p id="textoResultado"></p>
+        <div class="dicas" id="dicasMIP"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
