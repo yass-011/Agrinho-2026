@@ -36,8 +36,8 @@ function calcular() {
         // CASO DE INFESTAÇÃO
         resDiv.className = 'alerta';
         let totalDose = area * dosePorHectare;
-        titulo.innerText = "⚠️ Nível de Alerta Econômico";
-        texto.innerText = `A infestação atingiu o nível crítico. Para evitar perda da safra em ${area} hectares, a intervenção é necessária.`;
+        titulo.innerHTML = "<strong>⚠️ Nível de Alerta Econômico</strong>";
+        texto.innerHTML = `<strong>A infestação atingiu o nível crítico. Para evitar perda da safra em ${area} hectares, a intervenção é necessária.</strong>`;
         dicas.innerHTML = `
             <strong>Plano de Ação:</strong><br>
             • <b>Dose Calculada:</b> Aplique no máximo ${totalDose.toFixed(2)} Litros.<br>
